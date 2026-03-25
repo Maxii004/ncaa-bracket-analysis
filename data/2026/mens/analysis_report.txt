@@ -1,0 +1,71 @@
+======================================================================
+  2026 NCAA MEN'S TOURNAMENT — DATA-DRIVEN ANALYSIS
+  Metrics: AdjEM · AdjO · AdjD · Q1 Wins · Simulation % · Seed
+======================================================================
+
+📊 CONTENDER SCORECARD (out of 6 champion profile criteria)
+----------------------------------------------------------------------
+Team                 Seed Region       AdjEM    AdjO    AdjD   Q1W   Sim%  Score
+----------------------------------------------------------------------
+Duke                    1 east          33.5   122.4    88.9    12   23.0     6/6
+Arizona                 1 west          30.6   120.8    90.2    10   12.0     6/6
+Michigan                1 midwest       28.2   119.6    91.4    10   20.0     6/6
+Houston                 2 south         27.4   117.2    89.8     9    6.0     6/6
+Purdue                  2 west          27.3   119.1    91.8     9    3.0     6/6
+Florida                 1 south         27.2   118.8    91.6     9    9.0     6/6
+UConn                   2 east          26.5   118.6    92.1     9    4.0     6/6
+Illinois                3 south         26.2   121.4    95.2     7    4.0     6/6
+Iowa State              2 midwest       25.6   118.3    92.7     8    3.0     6/6
+Gonzaga                 3 west          22.8   117.4    94.6     7    2.0     5/6
+Michigan State          3 east          21.9   116.2    94.3     8    2.0     5/6
+Kansas                  4 east          21.6   117.8    96.2     8    2.0     5/6
+Virginia                3 midwest       21.2   114.8    93.6     7    1.5     5/6
+Arkansas                4 west          19.5   115.6    96.1     6    1.5     4/6
+Alabama                 4 midwest       19.1   116.2    97.1     6    1.5     4/6
+Nebraska                4 south         19.0   115.8    96.8     6    1.5     4/6
+
+
+🗺️  REGION DIFFICULTY (avg AdjEM seeds 2-4 = gauntlet for the 1-seed)
+--------------------------------------------------
+  south         24.2  ████████████  ← Florida
+  east          23.3  ███████████  ← Duke
+  west          23.2  ███████████  ← Arizona
+  midwest       22.0  ██████████  ← Michigan
+
+
+⚠️  UPSET ALERT FLAGS (AdjEM gap < 8 pts/100 possessions)
+-----------------------------------------------------------------
+  🚨 HIGH  [west  ] (8) Villanova vs (9) Utah State                gap: 1.4
+  🚨 HIGH  [midwest] (8) Georgia vs (9) St. Louis                   gap: 1.4
+  🚨 HIGH  [east  ] (8) Ohio State vs (9) TCU                      gap: 1.8
+  🚨 HIGH  [south ] (8) Clemson vs (9) Iowa                        gap: 2.2
+  ⚠️  MOD  [east  ] (7) UCLA vs (10) UCF                           gap: 6.3
+  ⚠️  MOD  [west  ] (7) Miami FL vs (10) Missouri                  gap: 6.7
+  ⚠️  MOD  [midwest] (7) Kentucky vs (10) Santa Clara               gap: 7.1
+  ⚠️  MOD  [south ] (7) Saint Mary's vs (10) Texas A&M             gap: 7.1
+
+
+🏆 DATA BRACKET — FINAL FOUR PROJECTION
+--------------------------------------------------
+  east         → Duke (AdjEM: 33.5, Score: 6/6)
+  west         → Arizona (AdjEM: 30.6, Score: 6/6)
+  midwest      → Michigan (AdjEM: 28.2, Score: 6/6)
+  south        → Houston (AdjEM: 27.4, Score: 6/6)
+
+  🥇 PROJECTED CHAMPION: DUKE
+     AdjEM: 33.5 | AdjO: 122.4 | AdjD: 88.9 | SimPct: 23.0%
+
+
+📈 CINDERELLA WATCH (Seeds 10-15 with positive AdjEM)
+------------------------------------------------------------
+  (10) UCF                    AdjEM:   8.1 AdjO: 109.4  [east]
+  (10) Santa Clara            AdjEM:   6.2 AdjO: 108.8  [midwest]
+  (11) South Florida          AdjEM:   6.1 AdjO: 108.2  [east]
+  (10) Texas A&M              AdjEM:   5.7 AdjO: 108.6  [south]
+  (10) Missouri               AdjEM:   5.4 AdjO: 108.6  [west]
+  (12) Northern Iowa          AdjEM:   4.2 AdjO: 107.6  [east]
+  (11) Texas/NC State         AdjEM:   3.8 AdjO: 107.9  [west]
+  (11) SMU/Miami OH           AdjEM:   3.6 AdjO: 107.4  [midwest]
+  (11) VCU                    AdjEM:   3.0 AdjO: 107.2  [south]
+  (12) Akron                  AdjEM:   0.7 AdjO: 106.1  [midwest]
+  (12) High Point             AdjEM:   0.6 AdjO: 106.4  [west]

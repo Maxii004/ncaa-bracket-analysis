@@ -1,0 +1,52 @@
+======================================================================
+  2026 NCAA WOMEN'S TOURNAMENT — DATA-DRIVEN ANALYSIS
+  Metrics: AdjEM · AdjO · AdjD · Q1 Wins · Simulation % · Seed
+======================================================================
+
+📊 CONTENDER SCORECARD (out of 6 champion profile criteria)
+----------------------------------------------------------------------
+Team                 Seed Region       AdjEM    AdjO    AdjD   Q1W   Sim%  Score
+----------------------------------------------------------------------
+UConn                   1 fw1           42.2   102.4    60.2    12   47.0     6/6
+UCLA                    1 sac2          35.7    99.8    64.1    10   18.0     6/6
+Texas                   1 fw3           32.8    98.2    65.4    11   12.0     6/6
+S. Carolina             1 sac4          30.8    97.6    66.8    11    9.0     6/6
+LSU                     2 sac2          28.4   101.2    72.8     9   10.0     6/6
+Michigan                2 fw3           26.6    96.4    69.8     9    6.0     6/6
+Iowa                    2 sac4          25.2    95.8    70.6     9    4.0     5/6
+Vanderbilt              2 fw1           23.4    94.8    71.4     8    4.0     5/6
+Duke                    3 sac2          22.8    91.4    68.6     8    3.0     5/6
+TCU                     3 sac4          18.4    91.2    72.8     7    1.8     4/6
+Louisville              3 fw3           18.2    91.8    73.6     7    2.0     4/6
+Ohio State              3 fw1           17.9    92.1    74.2     7    2.0     4/6
+
+
+🗺️  REGION DIFFICULTY (avg AdjEM seeds 2-4 = gauntlet for the 1-seed)
+--------------------------------------------------
+  sac2          22.2  ███████████  ← UCLA
+  fw3           19.9  █████████  ← Texas
+  sac4          19.8  █████████  ← S. Carolina
+  fw1           18.7  █████████  ← UConn
+
+
+⚠️  UPSET ALERT FLAGS (AdjEM gap < 8 pts/100 possessions)
+-----------------------------------------------------------------
+  🚨 HIGH  [fw1   ] (8) Iowa State vs (9) Syracuse                 gap: 2.0
+  🚨 HIGH  [sac4  ] (8) Clemson vs (9) USC                         gap: 2.4
+  🚨 HIGH  [sac2  ] (8) Okla. State vs (9) Princeton               gap: 2.6
+  🚨 HIGH  [fw3   ] (8) Oregon vs (9) Virginia Tech                gap: 2.6
+
+
+🏆 DATA BRACKET — FINAL FOUR PROJECTION
+--------------------------------------------------
+  fw1          → UConn (AdjEM: 42.2, Score: 6/6)
+  sac2         → UCLA (AdjEM: 35.7, Score: 6/6)
+  fw3          → Texas (AdjEM: 32.8, Score: 6/6)
+  sac4         → S. Carolina (AdjEM: 30.8, Score: 6/6)
+
+  🥇 PROJECTED CHAMPION: UCONN
+     AdjEM: 42.2 | AdjO: 102.4 | AdjD: 60.2 | SimPct: 47.0%
+
+
+📈 CINDERELLA WATCH (Seeds 10-15 with positive AdjEM)
+------------------------------------------------------------
